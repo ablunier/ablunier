@@ -17,7 +17,7 @@ Most of my background is in PHP (Laravel, Symfony) with PostgreSQL/MySQL, and on
 
 ### 🎓 Currently learning
 
-I'm focused on **agentic development**, especially the engineering around the agent rather than the prompts: workflows, context docs, reusable skills, linters and architecture rules as guardrails, hooks, MCP servers and subagents. To me it's a natural extension of good architecture, because a well-structured codebase is easier to work on, for people and for agents.
+I'm focused on **agentic development**, especially the engineering around the agent: workflows, context docs, reusable skills, linters and architecture rules as guardrails, hooks, MCP servers and subagents. To me it's a natural extension of good architecture, because a well-structured codebase is easier to work on, for people and for agents.
 
 ### 🎸 More about me
 
