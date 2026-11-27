@@ -1,8 +1,8 @@
 ## 👋 Hi there
 
-I'm a full-stack developer based in Galicia (Spain) with 17 years of experience building web products across different stacks. These days I mainly work with TypeScript, using React on the frontend and Node on the backend, with a soft spot for DDD and hexagonal architecture.
+I'm a full-stack developer based in Galicia, Spain, with 17 years of experience building web products across different stacks. These days I work agent-first, mainly with TypeScript, using React on the frontend and Node on the backend, with a soft spot for DDD and hexagonal architecture.
 
-Most of my background is in PHP (Laravel, Symfony) with PostgreSQL/MySQL, and on the frontend JavaScript/TypeScript (Vue.js, Alpine.js, vanilla JS), HTML and CSS (Tailwind or vanilla).
+Most of my background is in PHP (Laravel, Symfony) with PostgreSQL/MySQL, and on the frontend JavaScript/TypeScript (Vue.js, Alpine.js, vanilla JS), HTML and CSS (Tailwind or vanilla). Along the way I've spent years building software for cinemas and bookshops.
 
 ### 🛠 I'm currently working on
 
